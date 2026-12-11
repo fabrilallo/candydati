@@ -15,11 +15,11 @@
     "screenshots": "playwright test -c playwright.screenshots.config.ts"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.65.1",
-    "@types/node": "26.6.6",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "26.6.11",
     "typescript": "6.0.3",
     "fflate": "0.8.3",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   }
 }
